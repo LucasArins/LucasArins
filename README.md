@@ -34,5 +34,5 @@ Também tenho experiência com o ERP **TOTVS**.
 
 ## Contato
 
-- E-mail: seuemail@exemplo.com
-- LinkedIn: linkedin.com/in/seu-perfil
+- E-mail: lucasarinscampos@gmail.com
+- LinkedIn: linkedin.com/in/lucasarinscampos
